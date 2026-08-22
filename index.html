@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reddit Automation Insights</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+    
+    <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+        <i class="fa-solid fa-sun"></i>
+    </button>
+    
+    <main class="container">
+        <header>
+            <h1><i class="fa-brands fa-reddit"></i> Tech <span>Insights</span></h1>
+            <p>Os posts mais relevantes sobre automação do Reddit selecionados para você</p>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="n8n">
+                <i class="fa-solid fa-network-wired"></i> n8n (Global)
+            </button>
+            <button class="tab-btn" data-tab="automacao">
+                <i class="fa-solid fa-robot"></i> Automação (Brasil)
+            </button>
+        </nav>
+
+        <section id="n8n" class="tab-content active">
+            <div class="posts-grid" id="grid-n8n">
+                <!-- Cards injectados via JS -->
+            </div>
+        </section>
+
+        <section id="automacao" class="tab-content">
+            <div class="posts-grid" id="grid-automacao">
+                <!-- Cards injectados via JS -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
